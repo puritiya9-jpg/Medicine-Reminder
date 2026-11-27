@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Doctor - Medicine Reminder</title>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>💊 Medicine Reminder</h1><p>Never Miss a Dose</p>
+<nav><a href="index.html">Home</a><a href="add.html">Add</a><a href="list.html">List</a><a href="reminders.html">Reminders</a><a href="about.html">About</a><a href="doctor.html">Doctor</a></nav></header>
+<div class="section"><h2>Our Doctors</h2>
+<div class="cards">
+<div class="card"><img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=800&q=80"><h3>Dr. Sharma</h3><p>General Physician<br>Timing: 9 AM - 1 PM<br>Experience: 10 Years</p></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=800&q=80"><h3>Dr. Patel</h3><p>Child Specialist<br>Timing: 2 PM - 5 PM<br>Experience: 8 Years</p></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=800&q=80"><h3>Dr. Khan</h3><p>Heart Specialist<br>Timing: 5 PM - 8 PM<br>Experience: 12 Years</p></div>
+</div></div>
+<div class="section"><h2>Book Appointment</h2>
+<div class="box">
+<label>Your Name</label>
+<input type="text" id="patientName" placeholder="Enter your name">
+<label>Select Doctor</label>
+<select id="doctorName">
+    <option>Dr. Sharma</option>
+    <option>Dr. Patel</option>
+    <option>Dr. Khan</option>
+</select>
+<label>Date</label>
+<input type="date" id="appointmentDate">
+<button onclick="bookDoctor()">Book Appointment</button>
+</div></div><div class="section">
+    <h2>Doctor Appointment Dashboard</h2>
+
+    <div class="box">
+        <h3>Patient Appointment Requests</h3>
+
+        <div id="appointmentList">
+            Loading appointments...
+        </div>
+
+        <button onclick="loadAppointments()">
+            Refresh Appointments
+        </button>
+    </div>
+</div>
+<footer>© 2024 Medicine Reminder | Privacy Policy | Support</footer>
+<script src="script.js"></script>
+</body></html>

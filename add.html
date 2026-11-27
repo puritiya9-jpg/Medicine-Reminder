@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Add Medicine - Medicine Reminder</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>💊 Medicine Reminder</h1>
+<p>Never Miss a Dose</p>
+<nav>
+<a href="index.html">Home</a>
+<a href="add.html">Add</a>
+<a href="list.html">List</a>
+<a href="reminders.html">Reminders</a>
+<a href="about.html">About</a>
+<a href="doctor.html">Doctor</a>
+</nav>
+</header>
+
+<div class="section">
+<h2>Add New Medicine</h2>
+
+<div class="box">
+
+<label>Medicine Name</label>
+<input type="text" id="name" placeholder="e.g. Paracetamol" required>
+
+<label>Time</label>
+<input type="time" id="time" required>
+
+<label>Days</label>
+<select id="days">
+<option>Every Day</option>
+<option>Monday to Friday</option>
+<option>Weekend Only</option>
+<option>Only Today</option>
+</select>
+
+<label>Mobile Number</label>
+<input type="tel" id="phone"
+placeholder="+91 Enter Mobile Number"
+pattern="[+]?[0-9]{10,15}" required>
+
+<label>
+<input type="checkbox" id="consent" required>
+I have permission to send reminder calls to this number.
+</label>
+
+<button onclick="addMedicine()">+ Add Reminder</button>
+
+<p style="text-align:center; margin-top:15px;">
+Add karke <b>List</b> page me dekho.
+</p>
+
+</div>
+</div>
+
+<footer>
+© 2024 Medicine Reminder | Privacy Policy | Support
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
